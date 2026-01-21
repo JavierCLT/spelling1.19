@@ -1,0 +1,2 @@
+This is a placeholder. In production, replace with actual 512x512 PNG icon.
+For now, you can generate icons at https://realfavicongenerator.net/

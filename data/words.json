@@ -1,0 +1,1106 @@
+[
+  {
+    "word": "cat",
+    "phonemes": ["K", "AE", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_a"],
+    "examples": ["The ___ sat on the mat.", "I have a pet ___."],
+    "tilesHint": ["c", "a", "t"]
+  },
+  {
+    "word": "mat",
+    "phonemes": ["M", "AE", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_a"],
+    "examples": ["Wipe your feet on the ___.", "The cat sat on the ___."],
+    "tilesHint": ["m", "a", "t"]
+  },
+  {
+    "word": "bat",
+    "phonemes": ["B", "AE", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_a"],
+    "examples": ["He swung the ___ at the ball.", "The ___ flew at night."],
+    "tilesHint": ["b", "a", "t"]
+  },
+  {
+    "word": "hat",
+    "phonemes": ["HH", "AE", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_a"],
+    "examples": ["She wore a red ___.", "Put your ___ on your head."],
+    "tilesHint": ["h", "a", "t"]
+  },
+  {
+    "word": "ran",
+    "phonemes": ["R", "AE", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_a"],
+    "examples": ["She ___ to the store.", "The dog ___ fast."],
+    "tilesHint": ["r", "a", "n"]
+  },
+  {
+    "word": "man",
+    "phonemes": ["M", "AE", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_a"],
+    "examples": ["The tall ___ wore a hat.", "That ___ is my dad."],
+    "tilesHint": ["m", "a", "n"]
+  },
+  {
+    "word": "can",
+    "phonemes": ["K", "AE", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_a"],
+    "examples": ["I ___ jump high!", "Open the ___ of beans."],
+    "tilesHint": ["c", "a", "n"]
+  },
+  {
+    "word": "sad",
+    "phonemes": ["S", "AE", "D"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_a"],
+    "examples": ["She felt ___ when her toy broke.", "Don't be ___."],
+    "tilesHint": ["s", "a", "d"]
+  },
+  {
+    "word": "bed",
+    "phonemes": ["B", "EH", "D"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_e"],
+    "examples": ["Time to go to ___.", "I sleep in my ___."],
+    "tilesHint": ["b", "e", "d"]
+  },
+  {
+    "word": "red",
+    "phonemes": ["R", "EH", "D"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_e"],
+    "examples": ["The apple is ___.", "My favorite color is ___."],
+    "tilesHint": ["r", "e", "d"]
+  },
+  {
+    "word": "ten",
+    "phonemes": ["T", "EH", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_e"],
+    "examples": ["Count to ___.", "I have ___ fingers."],
+    "tilesHint": ["t", "e", "n"]
+  },
+  {
+    "word": "pen",
+    "phonemes": ["P", "EH", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_e"],
+    "examples": ["Write with a ___.", "I need a blue ___."],
+    "tilesHint": ["p", "e", "n"]
+  },
+  {
+    "word": "hen",
+    "phonemes": ["HH", "EH", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_e"],
+    "examples": ["The ___ laid an egg.", "The red ___ clucked."],
+    "tilesHint": ["h", "e", "n"]
+  },
+  {
+    "word": "wet",
+    "phonemes": ["W", "EH", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_e"],
+    "examples": ["The grass is ___.", "Don't get your shoes ___."],
+    "tilesHint": ["w", "e", "t"]
+  },
+  {
+    "word": "pig",
+    "phonemes": ["P", "IH", "G"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_i"],
+    "examples": ["The ___ rolled in mud.", "Pink ___ at the farm."],
+    "tilesHint": ["p", "i", "g"]
+  },
+  {
+    "word": "big",
+    "phonemes": ["B", "IH", "G"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_i"],
+    "examples": ["The elephant is ___.", "That's a ___ house!"],
+    "tilesHint": ["b", "i", "g"]
+  },
+  {
+    "word": "sit",
+    "phonemes": ["S", "IH", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_i"],
+    "examples": ["Please ___ down.", "I ___ in my chair."],
+    "tilesHint": ["s", "i", "t"]
+  },
+  {
+    "word": "hit",
+    "phonemes": ["HH", "IH", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_i"],
+    "examples": ["Don't ___ your brother.", "I ___ the ball."],
+    "tilesHint": ["h", "i", "t"]
+  },
+  {
+    "word": "fin",
+    "phonemes": ["F", "IH", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_i"],
+    "examples": ["The fish has a ___.", "The shark's ___ is big."],
+    "tilesHint": ["f", "i", "n"]
+  },
+  {
+    "word": "dog",
+    "phonemes": ["D", "AA", "G"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_o"],
+    "examples": ["The ___ barked loudly.", "I walk my ___."],
+    "tilesHint": ["d", "o", "g"]
+  },
+  {
+    "word": "log",
+    "phonemes": ["L", "AA", "G"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_o"],
+    "examples": ["Sit on the ___.", "We saw a ___ in the woods."],
+    "tilesHint": ["l", "o", "g"]
+  },
+  {
+    "word": "hot",
+    "phonemes": ["HH", "AA", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_o"],
+    "examples": ["The stove is ___.", "It's a ___ day today."],
+    "tilesHint": ["h", "o", "t"]
+  },
+  {
+    "word": "pot",
+    "phonemes": ["P", "AA", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_o"],
+    "examples": ["Cook soup in a ___.", "The ___ is on the stove."],
+    "tilesHint": ["p", "o", "t"]
+  },
+  {
+    "word": "top",
+    "phonemes": ["T", "AA", "P"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_o"],
+    "examples": ["Climb to the ___.", "The toy is on ___."],
+    "tilesHint": ["t", "o", "p"]
+  },
+  {
+    "word": "hop",
+    "phonemes": ["HH", "AA", "P"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_o"],
+    "examples": ["Rabbits ___ around.", "Can you ___ on one foot?"],
+    "tilesHint": ["h", "o", "p"]
+  },
+  {
+    "word": "cup",
+    "phonemes": ["K", "AH", "P"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_u"],
+    "examples": ["Drink from the ___.", "Pour milk in the ___."],
+    "tilesHint": ["c", "u", "p"]
+  },
+  {
+    "word": "sun",
+    "phonemes": ["S", "AH", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_u"],
+    "examples": ["The ___ is bright.", "The ___ shines in the sky."],
+    "tilesHint": ["s", "u", "n"]
+  },
+  {
+    "word": "run",
+    "phonemes": ["R", "AH", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_u"],
+    "examples": ["I can ___ fast.", "Let's ___ to the park."],
+    "tilesHint": ["r", "u", "n"]
+  },
+  {
+    "word": "fun",
+    "phonemes": ["F", "AH", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_u"],
+    "examples": ["Playing is ___.", "We had ___ at the party."],
+    "tilesHint": ["f", "u", "n"]
+  },
+  {
+    "word": "bug",
+    "phonemes": ["B", "AH", "G"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_u"],
+    "examples": ["I saw a ___ on the leaf.", "The ___ crawled away."],
+    "tilesHint": ["b", "u", "g"]
+  },
+  {
+    "word": "home",
+    "phonemes": ["HH", "OW", "M"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_o"],
+    "examples": ["I went ___.", "My ___ is cozy."],
+    "tilesHint": ["h", "o", "m", "e"]
+  },
+  {
+    "word": "bone",
+    "phonemes": ["B", "OW", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_o"],
+    "examples": ["The dog buried a ___.", "I found a ___ in the yard."],
+    "tilesHint": ["b", "o", "n", "e"]
+  },
+  {
+    "word": "hope",
+    "phonemes": ["HH", "OW", "P"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_o"],
+    "examples": ["I ___ it's sunny tomorrow.", "We ___ to win."],
+    "tilesHint": ["h", "o", "p", "e"]
+  },
+  {
+    "word": "made",
+    "phonemes": ["M", "EY", "D"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_a"],
+    "examples": ["I ___ a sandcastle.", "She ___ cookies yesterday."],
+    "tilesHint": ["m", "a", "d", "e"]
+  },
+  {
+    "word": "cake",
+    "phonemes": ["K", "EY", "K"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_a"],
+    "examples": ["Birthday ___ is yummy.", "We ate chocolate ___."],
+    "tilesHint": ["c", "a", "k", "e"]
+  },
+  {
+    "word": "make",
+    "phonemes": ["M", "EY", "K"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_a"],
+    "examples": ["Let's ___ a fort.", "I can ___ a sandwich."],
+    "tilesHint": ["m", "a", "k", "e"]
+  },
+  {
+    "word": "name",
+    "phonemes": ["N", "EY", "M"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_a"],
+    "examples": ["What is your ___?", "My ___ is Sam."],
+    "tilesHint": ["n", "a", "m", "e"]
+  },
+  {
+    "word": "game",
+    "phonemes": ["G", "EY", "M"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_a"],
+    "examples": ["Let's play a ___.", "This ___ is fun!"],
+    "tilesHint": ["g", "a", "m", "e"]
+  },
+  {
+    "word": "kite",
+    "phonemes": ["K", "AY", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_i"],
+    "examples": ["Fly the ___ high.", "My ___ is red and blue."],
+    "tilesHint": ["k", "i", "t", "e"]
+  },
+  {
+    "word": "bike",
+    "phonemes": ["B", "AY", "K"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_i"],
+    "examples": ["Ride your ___.", "I got a new ___."],
+    "tilesHint": ["b", "i", "k", "e"]
+  },
+  {
+    "word": "time",
+    "phonemes": ["T", "AY", "M"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_i"],
+    "examples": ["What ___ is it?", "It's ___ to go."],
+    "tilesHint": ["t", "i", "m", "e"]
+  },
+  {
+    "word": "cute",
+    "phonemes": ["K", "Y", "UW", "T"],
+    "phonemeCount": 4,
+    "skills": ["cvce_long_u"],
+    "examples": ["The puppy is ___.", "That's a ___ hat!"],
+    "tilesHint": ["c", "u", "t", "e"]
+  },
+  {
+    "word": "ship",
+    "phonemes": ["SH", "IH", "P"],
+    "phonemeCount": 3,
+    "skills": ["digraph_sh", "cvc_short_i"],
+    "examples": ["The ___ sailed away.", "A big ___ on the ocean."],
+    "tilesHint": ["sh", "i", "p"]
+  },
+  {
+    "word": "shop",
+    "phonemes": ["SH", "AA", "P"],
+    "phonemeCount": 3,
+    "skills": ["digraph_sh", "cvc_short_o"],
+    "examples": ["Let's go to the ___.", "We ___ for food."],
+    "tilesHint": ["sh", "o", "p"]
+  },
+  {
+    "word": "fish",
+    "phonemes": ["F", "IH", "SH"],
+    "phonemeCount": 3,
+    "skills": ["digraph_sh", "cvc_short_i"],
+    "examples": ["The ___ swims in water.", "I caught a ___."],
+    "tilesHint": ["f", "i", "sh"]
+  },
+  {
+    "word": "dish",
+    "phonemes": ["D", "IH", "SH"],
+    "phonemeCount": 3,
+    "skills": ["digraph_sh", "cvc_short_i"],
+    "examples": ["Put food on the ___.", "Wash the ___."],
+    "tilesHint": ["d", "i", "sh"]
+  },
+  {
+    "word": "chip",
+    "phonemes": ["CH", "IH", "P"],
+    "phonemeCount": 3,
+    "skills": ["digraph_ch", "cvc_short_i"],
+    "examples": ["I ate a ___.", "The ___ was crunchy."],
+    "tilesHint": ["ch", "i", "p"]
+  },
+  {
+    "word": "chin",
+    "phonemes": ["CH", "IH", "N"],
+    "phonemeCount": 3,
+    "skills": ["digraph_ch", "cvc_short_i"],
+    "examples": ["Touch your ___.", "He has a pointy ___."],
+    "tilesHint": ["ch", "i", "n"]
+  },
+  {
+    "word": "chop",
+    "phonemes": ["CH", "AA", "P"],
+    "phonemeCount": 3,
+    "skills": ["digraph_ch", "cvc_short_o"],
+    "examples": ["___ the vegetables.", "We ___ wood."],
+    "tilesHint": ["ch", "o", "p"]
+  },
+  {
+    "word": "this",
+    "phonemes": ["DH", "IH", "S"],
+    "phonemeCount": 3,
+    "skills": ["digraph_th", "cvc_short_i"],
+    "examples": ["Look at ___.", "___ is my toy."],
+    "tilesHint": ["th", "i", "s"]
+  },
+  {
+    "word": "that",
+    "phonemes": ["DH", "AE", "T"],
+    "phonemeCount": 3,
+    "skills": ["digraph_th", "cvc_short_a"],
+    "examples": ["I want ___.", "___ looks fun."],
+    "tilesHint": ["th", "a", "t"]
+  },
+  {
+    "word": "then",
+    "phonemes": ["DH", "EH", "N"],
+    "phonemeCount": 3,
+    "skills": ["digraph_th", "cvc_short_e"],
+    "examples": ["First this, ___ that.", "We went home ___."],
+    "tilesHint": ["th", "e", "n"]
+  },
+  {
+    "word": "back",
+    "phonemes": ["B", "AE", "K"],
+    "phonemeCount": 3,
+    "skills": ["ck_rule", "cvc_short_a"],
+    "examples": ["Come ___.", "The ___ of the chair."],
+    "tilesHint": ["b", "a", "ck"]
+  },
+  {
+    "word": "duck",
+    "phonemes": ["D", "AH", "K"],
+    "phonemeCount": 3,
+    "skills": ["ck_rule", "cvc_short_u"],
+    "examples": ["The ___ quacked.", "I saw a ___ in the pond."],
+    "tilesHint": ["d", "u", "ck"]
+  },
+  {
+    "word": "rock",
+    "phonemes": ["R", "AA", "K"],
+    "phonemeCount": 3,
+    "skills": ["ck_rule", "cvc_short_o"],
+    "examples": ["I found a smooth ___.", "Throw the ___."],
+    "tilesHint": ["r", "o", "ck"]
+  },
+  {
+    "word": "sick",
+    "phonemes": ["S", "IH", "K"],
+    "phonemeCount": 3,
+    "skills": ["ck_rule", "cvc_short_i"],
+    "examples": ["I feel ___.", "Stay home if you're ___."],
+    "tilesHint": ["s", "i", "ck"]
+  },
+  {
+    "word": "chicken",
+    "phonemes": ["CH", "IH", "K", "AH", "N"],
+    "phonemeCount": 5,
+    "skills": ["digraph_ch", "ck_rule"],
+    "examples": ["We had ___ for dinner.", "The ___ laid eggs."],
+    "tilesHint": ["ch", "i", "ck", "e", "n"]
+  },
+  {
+    "word": "tree",
+    "phonemes": ["T", "R", "IY"],
+    "phonemeCount": 3,
+    "skills": ["blend_tr", "vowel_team_ee"],
+    "examples": ["Climb the ___.", "The ___ has green leaves."],
+    "tilesHint": ["t", "r", "ee"]
+  },
+  {
+    "word": "stop",
+    "phonemes": ["S", "T", "AA", "P"],
+    "phonemeCount": 4,
+    "skills": ["blend_st", "cvc_short_o"],
+    "examples": ["___ at the sign.", "Don't ___ now!"],
+    "tilesHint": ["s", "t", "o", "p"]
+  },
+  {
+    "word": "step",
+    "phonemes": ["S", "T", "EH", "P"],
+    "phonemeCount": 4,
+    "skills": ["blend_st", "cvc_short_e"],
+    "examples": ["Take a ___ forward.", "Watch your ___."],
+    "tilesHint": ["s", "t", "e", "p"]
+  },
+  {
+    "word": "trip",
+    "phonemes": ["T", "R", "IH", "P"],
+    "phonemeCount": 4,
+    "skills": ["blend_tr", "cvc_short_i"],
+    "examples": ["Don't ___ on the rug.", "We took a ___."],
+    "tilesHint": ["t", "r", "i", "p"]
+  },
+  {
+    "word": "blue",
+    "phonemes": ["B", "L", "UW"],
+    "phonemeCount": 3,
+    "skills": ["blend_bl"],
+    "examples": ["The sky is ___.", "My favorite color is ___."],
+    "tilesHint": ["b", "l", "ue"]
+  },
+  {
+    "word": "flag",
+    "phonemes": ["F", "L", "AE", "G"],
+    "phonemeCount": 4,
+    "skills": ["blend_fl", "cvc_short_a"],
+    "examples": ["Wave the ___.", "The ___ is red and white."],
+    "tilesHint": ["f", "l", "a", "g"]
+  },
+  {
+    "word": "see",
+    "phonemes": ["S", "IY"],
+    "phonemeCount": 2,
+    "skills": ["vowel_team_ee"],
+    "examples": ["Can you ___ the bird?", "I ___ a rainbow."],
+    "tilesHint": ["s", "ee"]
+  },
+  {
+    "word": "bee",
+    "phonemes": ["B", "IY"],
+    "phonemeCount": 2,
+    "skills": ["vowel_team_ee"],
+    "examples": ["The ___ buzzed.", "A ___ makes honey."],
+    "tilesHint": ["b", "ee"]
+  },
+  {
+    "word": "feet",
+    "phonemes": ["F", "IY", "T"],
+    "phonemeCount": 3,
+    "skills": ["vowel_team_ee"],
+    "examples": ["Wash your ___.", "I have two ___."],
+    "tilesHint": ["f", "ee", "t"]
+  },
+  {
+    "word": "rain",
+    "phonemes": ["R", "EY", "N"],
+    "phonemeCount": 3,
+    "skills": ["vowel_team_ai"],
+    "examples": ["The ___ is falling.", "I like ___."],
+    "tilesHint": ["r", "ai", "n"]
+  },
+  {
+    "word": "train",
+    "phonemes": ["T", "R", "EY", "N"],
+    "phonemeCount": 4,
+    "skills": ["blend_tr", "vowel_team_ai"],
+    "examples": ["The ___ goes fast.", "Ride the ___."],
+    "tilesHint": ["t", "r", "ai", "n"]
+  },
+  {
+    "word": "boat",
+    "phonemes": ["B", "OW", "T"],
+    "phonemeCount": 3,
+    "skills": ["vowel_team_oa"],
+    "examples": ["Sail the ___.", "The ___ floats."],
+    "tilesHint": ["b", "oa", "t"]
+  },
+  {
+    "word": "coat",
+    "phonemes": ["K", "OW", "T"],
+    "phonemeCount": 3,
+    "skills": ["vowel_team_oa"],
+    "examples": ["Wear your ___.", "It's cold, put on a ___."],
+    "tilesHint": ["c", "oa", "t"]
+  },
+  {
+    "word": "play",
+    "phonemes": ["P", "L", "EY"],
+    "phonemeCount": 3,
+    "skills": ["blend_bl", "vowel_team_ay"],
+    "examples": ["Let's ___ outside.", "I ___ with my friends."],
+    "tilesHint": ["p", "l", "ay"]
+  },
+  {
+    "word": "day",
+    "phonemes": ["D", "EY"],
+    "phonemeCount": 2,
+    "skills": ["vowel_team_ay"],
+    "examples": ["Have a nice ___.", "Today is a sunny ___."],
+    "tilesHint": ["d", "ay"]
+  },
+  {
+    "word": "car",
+    "phonemes": ["K", "AA", "R"],
+    "phonemeCount": 3,
+    "skills": ["r_controlled_ar"],
+    "examples": ["Drive the ___.", "My ___ is fast."],
+    "tilesHint": ["c", "ar"]
+  },
+  {
+    "word": "star",
+    "phonemes": ["S", "T", "AA", "R"],
+    "phonemeCount": 4,
+    "skills": ["blend_st", "r_controlled_ar"],
+    "examples": ["I see a ___.", "The ___ is bright."],
+    "tilesHint": ["s", "t", "ar"]
+  },
+  {
+    "word": "park",
+    "phonemes": ["P", "AA", "R", "K"],
+    "phonemeCount": 4,
+    "skills": ["r_controlled_ar"],
+    "examples": ["Play at the ___.", "We go to the ___."],
+    "tilesHint": ["p", "ar", "k"]
+  },
+  {
+    "word": "for",
+    "phonemes": ["F", "AO", "R"],
+    "phonemeCount": 3,
+    "skills": ["r_controlled_or"],
+    "examples": ["This is ___ you.", "I did it ___ fun."],
+    "tilesHint": ["f", "or"]
+  },
+  {
+    "word": "store",
+    "phonemes": ["S", "T", "AO", "R"],
+    "phonemeCount": 4,
+    "skills": ["blend_st", "r_controlled_or"],
+    "examples": ["First Alex and Jack went to the ___.", "We buy food at the ___."],
+    "tilesHint": ["s", "t", "or", "e"]
+  },
+  {
+    "word": "her",
+    "phonemes": ["HH", "ER"],
+    "phonemeCount": 2,
+    "skills": ["r_controlled_er"],
+    "examples": ["Give it to ___.", "That's ___ toy."],
+    "tilesHint": ["h", "er"]
+  },
+  {
+    "word": "the",
+    "phonemes": ["DH", "AH"],
+    "phonemeCount": 2,
+    "skills": ["tricky_word"],
+    "examples": ["Look at ___ dog.", "___ cat is sleeping."],
+    "tilesHint": ["th", "e"]
+  },
+  {
+    "word": "to",
+    "phonemes": ["T", "UW"],
+    "phonemeCount": 2,
+    "skills": ["tricky_word"],
+    "examples": ["Go ___ school.", "I want ___ play."],
+    "tilesHint": ["t", "o"]
+  },
+  {
+    "word": "was",
+    "phonemes": ["W", "AA", "Z"],
+    "phonemeCount": 3,
+    "skills": ["tricky_word"],
+    "examples": ["It ___ sunny.", "She ___ happy."],
+    "tilesHint": ["w", "a", "s"]
+  },
+  {
+    "word": "said",
+    "phonemes": ["S", "EH", "D"],
+    "phonemeCount": 3,
+    "skills": ["tricky_word"],
+    "examples": ["She ___ hello.", "He ___ thank you."],
+    "tilesHint": ["s", "ai", "d"]
+  },
+  {
+    "word": "you",
+    "phonemes": ["Y", "UW"],
+    "phonemeCount": 2,
+    "skills": ["tricky_word"],
+    "examples": ["I see ___.", "Are ___ ready?"],
+    "tilesHint": ["y", "ou"]
+  },
+  {
+    "word": "they",
+    "phonemes": ["DH", "EY"],
+    "phonemeCount": 2,
+    "skills": ["tricky_word", "vowel_team_ay"],
+    "examples": ["___ went home.", "___ are my friends."],
+    "tilesHint": ["th", "ey"]
+  },
+  {
+    "word": "carrots",
+    "phonemes": ["K", "AE", "R", "AH", "T", "S"],
+    "phonemeCount": 6,
+    "skills": ["r_controlled_ar"],
+    "examples": ["Rabbits eat ___.", "Orange ___ are healthy."],
+    "tilesHint": ["c", "ar", "r", "o", "t", "s"]
+  },
+  {
+    "word": "onions",
+    "phonemes": ["AH", "N", "Y", "AH", "N", "Z"],
+    "phonemeCount": 6,
+    "skills": ["cvc_short_u"],
+    "examples": ["Cut the ___.", "___ make me cry."],
+    "tilesHint": ["o", "n", "i", "o", "n", "s"]
+  },
+  {
+    "word": "first",
+    "phonemes": ["F", "ER", "S", "T"],
+    "phonemeCount": 4,
+    "skills": ["r_controlled_er", "blend_st"],
+    "examples": ["I was ___.", "___ we ate, then we played."],
+    "tilesHint": ["f", "ir", "s", "t"]
+  },
+  {
+    "word": "went",
+    "phonemes": ["W", "EH", "N", "T"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_e"],
+    "examples": ["We ___ to the park.", "She ___ home."],
+    "tilesHint": ["w", "e", "n", "t"]
+  },
+  {
+    "word": "bought",
+    "phonemes": ["B", "AO", "T"],
+    "phonemeCount": 3,
+    "skills": ["tricky_word"],
+    "examples": ["They ___ food.", "I ___ a new toy."],
+    "tilesHint": ["b", "ou", "g", "h", "t"]
+  },
+  {
+    "word": "green",
+    "phonemes": ["G", "R", "IY", "N"],
+    "phonemeCount": 4,
+    "skills": ["blend_gr", "vowel_team_ee"],
+    "examples": ["The grass is ___.", "___ is my favorite color."],
+    "tilesHint": ["g", "r", "ee", "n"]
+  },
+  {
+    "word": "truck",
+    "phonemes": ["T", "R", "AH", "K"],
+    "phonemeCount": 4,
+    "skills": ["blend_tr", "ck_rule"],
+    "examples": ["The ___ carries boxes.", "A big red ___."],
+    "tilesHint": ["t", "r", "u", "ck"]
+  },
+  {
+    "word": "black",
+    "phonemes": ["B", "L", "AE", "K"],
+    "phonemeCount": 4,
+    "skills": ["blend_bl", "ck_rule"],
+    "examples": ["The cat is ___.", "___ and white."],
+    "tilesHint": ["b", "l", "a", "ck"]
+  },
+  {
+    "word": "snack",
+    "phonemes": ["S", "N", "AE", "K"],
+    "phonemeCount": 4,
+    "skills": ["ck_rule"],
+    "examples": ["I ate a ___.", "What's for ___?"],
+    "tilesHint": ["s", "n", "a", "ck"]
+  },
+  {
+    "word": "moon",
+    "phonemes": ["M", "UW", "N"],
+    "phonemeCount": 3,
+    "skills": ["vowel_team_ee"],
+    "examples": ["The ___ is bright.", "I see the ___ at night."],
+    "tilesHint": ["m", "oo", "n"]
+  },
+  {
+    "word": "soon",
+    "phonemes": ["S", "UW", "N"],
+    "phonemeCount": 3,
+    "skills": ["vowel_team_ee"],
+    "examples": ["We'll go ___.", "See you ___."],
+    "tilesHint": ["s", "oo", "n"]
+  },
+  {
+    "word": "read",
+    "phonemes": ["R", "IY", "D"],
+    "phonemeCount": 3,
+    "skills": ["vowel_team_ea"],
+    "examples": ["I ___ a book.", "Can you ___ this?"],
+    "tilesHint": ["r", "ea", "d"]
+  },
+  {
+    "word": "head",
+    "phonemes": ["HH", "EH", "D"],
+    "phonemeCount": 3,
+    "skills": ["vowel_team_ea", "cvc_short_e"],
+    "examples": ["Pat your ___.", "My ___ hurts."],
+    "tilesHint": ["h", "ea", "d"]
+  },
+  {
+    "word": "bread",
+    "phonemes": ["B", "R", "EH", "D"],
+    "phonemeCount": 4,
+    "skills": ["blend_br", "vowel_team_ea"],
+    "examples": ["I like ___.", "Toast the ___."],
+    "tilesHint": ["b", "r", "ea", "d"]
+  },
+  {
+    "word": "nest",
+    "phonemes": ["N", "EH", "S", "T"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_e"],
+    "examples": ["The bird built a ___.", "Eggs in the ___."],
+    "tilesHint": ["n", "e", "s", "t"]
+  },
+  {
+    "word": "best",
+    "phonemes": ["B", "EH", "S", "T"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_e"],
+    "examples": ["You're the ___!", "My ___ friend."],
+    "tilesHint": ["b", "e", "s", "t"]
+  },
+  {
+    "word": "test",
+    "phonemes": ["T", "EH", "S", "T"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_e"],
+    "examples": ["Take the ___.", "I passed the ___."],
+    "tilesHint": ["t", "e", "s", "t"]
+  },
+  {
+    "word": "milk",
+    "phonemes": ["M", "IH", "L", "K"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_i"],
+    "examples": ["Drink your ___.", "White ___ in the cup."],
+    "tilesHint": ["m", "i", "l", "k"]
+  },
+  {
+    "word": "just",
+    "phonemes": ["JH", "AH", "S", "T"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_u"],
+    "examples": ["I ___ arrived.", "Wait ___ a minute."],
+    "tilesHint": ["j", "u", "s", "t"]
+  },
+  {
+    "word": "must",
+    "phonemes": ["M", "AH", "S", "T"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_u"],
+    "examples": ["You ___ listen.", "I ___ go now."],
+    "tilesHint": ["m", "u", "s", "t"]
+  },
+  {
+    "word": "fast",
+    "phonemes": ["F", "AE", "S", "T"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_a"],
+    "examples": ["Run ___!", "The car is ___."],
+    "tilesHint": ["f", "a", "s", "t"]
+  },
+  {
+    "word": "last",
+    "phonemes": ["L", "AE", "S", "T"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_a"],
+    "examples": ["You're ___.", "The ___ one left."],
+    "tilesHint": ["l", "a", "s", "t"]
+  },
+  {
+    "word": "jump",
+    "phonemes": ["JH", "AH", "M", "P"],
+    "phonemeCount": 4,
+    "skills": ["cvc_short_u"],
+    "examples": ["Can you ___?", "___ over the rope."],
+    "tilesHint": ["j", "u", "m", "p"]
+  },
+  {
+    "word": "with",
+    "phonemes": ["W", "IH", "DH"],
+    "phonemeCount": 3,
+    "skills": ["digraph_th", "cvc_short_i"],
+    "examples": ["Come ___ me.", "I play ___ friends."],
+    "tilesHint": ["w", "i", "th"]
+  },
+  {
+    "word": "when",
+    "phonemes": ["W", "EH", "N"],
+    "phonemeCount": 3,
+    "skills": ["digraph_wh", "cvc_short_e"],
+    "examples": ["___ will we go?", "___ is lunch?"],
+    "tilesHint": ["wh", "e", "n"]
+  },
+  {
+    "word": "what",
+    "phonemes": ["W", "AA", "T"],
+    "phonemeCount": 3,
+    "skills": ["digraph_wh", "cvc_short_o"],
+    "examples": ["___ is that?", "___ do you see?"],
+    "tilesHint": ["wh", "a", "t"]
+  },
+  {
+    "word": "white",
+    "phonemes": ["W", "AY", "T"],
+    "phonemeCount": 3,
+    "skills": ["digraph_wh", "cvce_long_i"],
+    "examples": ["Snow is ___.", "A ___ cloud."],
+    "tilesHint": ["wh", "i", "t", "e"]
+  },
+  {
+    "word": "while",
+    "phonemes": ["W", "AY", "L"],
+    "phonemeCount": 3,
+    "skills": ["digraph_wh", "cvce_long_i"],
+    "examples": ["Wait a ___.", "Stay for a ___."],
+    "tilesHint": ["wh", "i", "l", "e"]
+  },
+  {
+    "word": "think",
+    "phonemes": ["TH", "IH", "NG", "K"],
+    "phonemeCount": 4,
+    "skills": ["digraph_th", "cvc_short_i"],
+    "examples": ["I ___ it's fun.", "What do you ___?"],
+    "tilesHint": ["th", "i", "nk"]
+  },
+  {
+    "word": "thank",
+    "phonemes": ["TH", "AE", "NG", "K"],
+    "phonemeCount": 4,
+    "skills": ["digraph_th", "cvc_short_a"],
+    "examples": ["___ you!", "I ___ my mom."],
+    "tilesHint": ["th", "a", "nk"]
+  },
+  {
+    "word": "thing",
+    "phonemes": ["TH", "IH", "NG"],
+    "phonemeCount": 3,
+    "skills": ["digraph_th", "cvc_short_i"],
+    "examples": ["What's that ___?", "A cool ___."],
+    "tilesHint": ["th", "i", "ng"]
+  },
+  {
+    "word": "king",
+    "phonemes": ["K", "IH", "NG"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_i"],
+    "examples": ["The ___ wore a crown.", "A ___ and queen."],
+    "tilesHint": ["k", "i", "ng"]
+  },
+  {
+    "word": "sing",
+    "phonemes": ["S", "IH", "NG"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_i"],
+    "examples": ["Let's ___ a song.", "I can ___."],
+    "tilesHint": ["s", "i", "ng"]
+  },
+  {
+    "word": "ring",
+    "phonemes": ["R", "IH", "NG"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_i"],
+    "examples": ["A shiny ___.", "The bell will ___."],
+    "tilesHint": ["r", "i", "ng"]
+  },
+  {
+    "word": "long",
+    "phonemes": ["L", "AO", "NG"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_o"],
+    "examples": ["A ___ rope.", "How ___ is it?"],
+    "tilesHint": ["l", "o", "ng"]
+  },
+  {
+    "word": "song",
+    "phonemes": ["S", "AO", "NG"],
+    "phonemeCount": 3,
+    "skills": ["cvc_short_o"],
+    "examples": ["Sing a ___.", "My favorite ___."],
+    "tilesHint": ["s", "o", "ng"]
+  },
+  {
+    "word": "farm",
+    "phonemes": ["F", "AA", "R", "M"],
+    "phonemeCount": 4,
+    "skills": ["r_controlled_ar"],
+    "examples": ["Animals live on a ___.", "Visit the ___."],
+    "tilesHint": ["f", "ar", "m"]
+  },
+  {
+    "word": "yard",
+    "phonemes": ["Y", "AA", "R", "D"],
+    "phonemeCount": 4,
+    "skills": ["r_controlled_ar"],
+    "examples": ["Play in the ___.", "Our ___ has grass."],
+    "tilesHint": ["y", "ar", "d"]
+  },
+  {
+    "word": "hard",
+    "phonemes": ["HH", "AA", "R", "D"],
+    "phonemeCount": 4,
+    "skills": ["r_controlled_ar"],
+    "examples": ["This is ___.", "The rock is ___."],
+    "tilesHint": ["h", "ar", "d"]
+  },
+  {
+    "word": "corn",
+    "phonemes": ["K", "AO", "R", "N"],
+    "phonemeCount": 4,
+    "skills": ["r_controlled_or"],
+    "examples": ["Yellow ___ on the cob.", "I like ___."],
+    "tilesHint": ["c", "or", "n"]
+  },
+  {
+    "word": "born",
+    "phonemes": ["B", "AO", "R", "N"],
+    "phonemeCount": 4,
+    "skills": ["r_controlled_or"],
+    "examples": ["I was ___ in May.", "The baby was ___."],
+    "tilesHint": ["b", "or", "n"]
+  },
+  {
+    "word": "turn",
+    "phonemes": ["T", "ER", "N"],
+    "phonemeCount": 3,
+    "skills": ["r_controlled_er"],
+    "examples": ["___ around.", "It's my ___."],
+    "tilesHint": ["t", "ur", "n"]
+  },
+  {
+    "word": "burn",
+    "phonemes": ["B", "ER", "N"],
+    "phonemeCount": 3,
+    "skills": ["r_controlled_er"],
+    "examples": ["Don't ___ yourself.", "The fire will ___."],
+    "tilesHint": ["b", "ur", "n"]
+  },
+  {
+    "word": "bird",
+    "phonemes": ["B", "ER", "D"],
+    "phonemeCount": 3,
+    "skills": ["r_controlled_er"],
+    "examples": ["The ___ flew away.", "I see a blue ___."],
+    "tilesHint": ["b", "ir", "d"]
+  },
+  {
+    "word": "girl",
+    "phonemes": ["G", "ER", "L"],
+    "phonemeCount": 3,
+    "skills": ["r_controlled_er"],
+    "examples": ["The ___ ran fast.", "A happy ___."],
+    "tilesHint": ["g", "ir", "l"]
+  },
+  {
+    "word": "came",
+    "phonemes": ["K", "EY", "M"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_a"],
+    "examples": ["I ___ to visit.", "She ___ home."],
+    "tilesHint": ["c", "a", "m", "e"]
+  },
+  {
+    "word": "take",
+    "phonemes": ["T", "EY", "K"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_a"],
+    "examples": ["___ my hand.", "Can I ___ this?"],
+    "tilesHint": ["t", "a", "k", "e"]
+  },
+  {
+    "word": "like",
+    "phonemes": ["L", "AY", "K"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_i"],
+    "examples": ["I ___ pizza.", "Do you ___ it?"],
+    "tilesHint": ["l", "i", "k", "e"]
+  },
+  {
+    "word": "nine",
+    "phonemes": ["N", "AY", "N"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_i"],
+    "examples": ["I am ___ years old.", "Count to ___."],
+    "tilesHint": ["n", "i", "n", "e"]
+  },
+  {
+    "word": "five",
+    "phonemes": ["F", "AY", "V"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_i"],
+    "examples": ["I have ___ fingers.", "Count to ___."],
+    "tilesHint": ["f", "i", "v", "e"]
+  },
+  {
+    "word": "note",
+    "phonemes": ["N", "OW", "T"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_o"],
+    "examples": ["Write a ___.", "Leave a ___ for mom."],
+    "tilesHint": ["n", "o", "t", "e"]
+  },
+  {
+    "word": "close",
+    "phonemes": ["K", "L", "OW", "Z"],
+    "phonemeCount": 4,
+    "skills": ["blend_cl", "cvce_long_o"],
+    "examples": ["___ the door.", "Come ___ to me."],
+    "tilesHint": ["c", "l", "o", "s", "e"]
+  },
+  {
+    "word": "those",
+    "phonemes": ["DH", "OW", "Z"],
+    "phonemeCount": 3,
+    "skills": ["digraph_th", "cvce_long_o"],
+    "examples": ["Look at ___.", "___ are mine."],
+    "tilesHint": ["th", "o", "s", "e"]
+  },
+  {
+    "word": "use",
+    "phonemes": ["Y", "UW", "Z"],
+    "phonemeCount": 3,
+    "skills": ["cvce_long_u"],
+    "examples": ["I can ___ this.", "___ your words."],
+    "tilesHint": ["u", "s", "e"]
+  }
+]
